@@ -27,12 +27,12 @@
 
 Traditional job portals bury candidates behind 10-page forms and flood hiring managers with hundreds of unscreened resumes.
 
-**FinTalent Partners** is built around **speed, human domain screening, and transparency** — led directly by **Ami Bhanushali** and a specialized Chartered Accountancy & Corporate Finance search desk serving **Mumbai (BKC)**, **Delhi NCR (Connaught Place)**, **Bengaluru (Indiranagar)**, **Pune**, and **Pan-India**.
+**FinTalent Partners** is built around **speed, human domain screening, and transparency** - led directly by **Ami Bhanushali** and a specialized Chartered Accountancy & Corporate Finance search desk serving **Mumbai (BKC)**, **Delhi NCR (Connaught Place)**, **Bengaluru (Indiranagar)**, **Pune**, and **Pan-India**.
 
 | What Matters Most | Traditional Job Portals | FinTalent Partners Studio |
 | :--- | :--- | :--- |
-| **Candidate Application Time** | 15–20 mins across multi-step signup forms | **Under 60 seconds** — 1-screen form, no account wall |
-| **Candidate Placement Fee** | Paid "priority boosts" & upsells | **₹0 Forever — 100% Free** at every stage |
+| **Candidate Application Time** | 15–20 mins across multi-step signup forms | **Under 60 seconds** - 1-screen form, no account wall |
+| **Candidate Placement Fee** | Paid "priority boosts" & upsells | **₹0 Forever - 100% Free** at every stage |
 | **Application Visibility** | Black-hole applications with zero feedback | **Live 5-Stage Pipeline Tracker** via Mobile + DOB |
 | **Recruiter Resume Quality** | 200+ unfiltered keyword matches | **3–5 ICAI-verified, technically screened profiles** |
 | **Recruiter Turnaround** | Weeks of manual screening | **24 to 48 hours** for core CA, Tax & Finance roles |
@@ -54,8 +54,8 @@ flowchart LR
 
 1. **Explore Real Open Mandates Immediately**
    - Switch to **I'm Looking for a Job** on the home screen to see live active roles with transparent LPA / monthly stipend bands and work locations.
-   - Spot a role you like? Click **`Apply in 60s`** — your target role, domain, city, and expected compensation automatically pre-fill in the form below.
-2. **Submit Once — Reach 40+ Vetted Firms & Corporates**
+   - Spot a role you like? Click **`Apply in 60s`** - your target role, domain, city, and expected compensation automatically pre-fill in the form below.
+2. **Submit Once - Reach 40+ Vetted Firms & Corporates**
    - No repetitive typing: tap quick presets for **Qualification**, **Practice Domain**, **Experience**, **City**, and **Expected CTC**, attach your **PDF Resume**, and submit in one click.
    - Strictly confidential: your resume is shared **only** with verified hiring partners where your profile fits.
 3. **Track Your Status Anytime (Zero Password Needed)**
@@ -78,7 +78,7 @@ flowchart LR
 - **Browse Ready-to-Interview Profiles Instantly**: Switch to **`I'm Hiring Talent`** / **`Talent Pool`** to view anonymized pre-vetted candidates with qualification pedigree (e.g., *1st Attempt CA, Big 4 Articleship, SAP S/4 HANA FICO*), notice period, city, and CTC expectations.
 - **1-Tap Role Quick-Fill**: Select presets like *Statutory Audit Senior*, *Startup FP&A Lead*, *GST Litigation Lead*, *Direct Tax Manager*, *CA Article Trainee*, or *SAP Controller* to submit a hiring mandate in **under 45 seconds**.
 - **Risk-Free Partnership**:
-  - **Zero upfront retainer** — success-linked placement structure
+  - **Zero upfront retainer** - success-linked placement structure
   - **ICAI credential, attempt count & articleship verification** performed upfront
   - **90-day replacement cover** on corporate mandates
 

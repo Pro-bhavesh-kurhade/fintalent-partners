@@ -1,4 +1,4 @@
-# FinTalent Partners Design System — Neo-Editorial Fintech Studio (v2.0)
+# FinTalent Partners Design System - Neo-Editorial Fintech Studio (v2.0)
 
 ## Design Philosophy
 1. **Zero Turnaround Over Scroll Fatigue**: Both Candidates and Recruiters reach live actionable inventory (`Open Roles` & `Pre-Vetted Talent`) immediately below the hero fold, with 1-click pre-fill straight into a single-screen Express Action Studio.
@@ -10,9 +10,9 @@
 - **Data, Compensation, Codes & Badges**: `JetBrains Mono` (500–700 weight)
 
 ## Core Tokens
-- `--accent-lime`: `#C8FF32` — Primary high-velocity candidate & CTA highlight
-- `--accent-coral`: `#FF6B4A` — Recruiter hiring desk & urgent mandate badge
-- `--accent-cobalt`: `#3B5BFF` — Practice tags & secondary interactive controls
-- `--accent-mint`: `#12B886` — ICAI verification & live pipeline active signals
+- `--accent-lime`: `#C8FF32` - Primary high-velocity candidate & CTA highlight
+- `--accent-coral`: `#FF6B4A` - Recruiter hiring desk & urgent mandate badge
+- `--accent-cobalt`: `#3B5BFF` - Practice tags & secondary interactive controls
+- `--accent-mint`: `#12B886` - ICAI verification & live pipeline active signals
 - Dark Canvas: `#090B10` with `#111522` elevated glass cards
 - Light Canvas: `#FAF7F0` with `#FFFFFF` cards, `1.5px solid #0D1017` borders, and `5px 5px 0px #0D1017` tactile pop shadows
